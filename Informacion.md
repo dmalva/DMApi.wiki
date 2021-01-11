@@ -2,6 +2,6 @@
 <p>Esto es una prueba para agregar a mi capacitacion la wiki respecto a la generacion de datos</p>
 <br>
 <ul>
-<li><a href="www.google.com">Mis Informes</a></li>
+<li style="background-color:red;"><a href="www.google.com">Mis Informes</a></li>
 <li><a href="www.google.com">Mas Datos</a></li>
 </ul>
